@@ -1,0 +1,6 @@
+pip install opencv-python 
+
+pip uninstall mediapipe
+pip install mediapipe==0.10.21
+opencv-python
+mediapipe==0.10.21
